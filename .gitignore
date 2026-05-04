@@ -1,0 +1,18 @@
+# Personal video library — never ship downloaded transcripts/metadata
+fusion360_videos/
+
+# Python bytecode
+__pycache__/
+*.pyc
+*.pyo
+
+# macOS
+.DS_Store
+
+# Test result artifacts
+.agent-test-results/
+
+# Editor cruft
+.vscode/
+.idea/
+*.swp

@@ -1,0 +1,113 @@
+[00:00] Your third challenge in Fusion starts right now, modeling a paperclip.
+[00:04] I'm Kevin Kennedy, and this is Day 3 of LearnFusion in 30 Days.
+[00:09] Today, we're using this everyday object to master the Sweep tool and professional sketching habits.
+[00:15] Let's get started.
+[00:18] Start with a new part design file and save your design.
+[00:21] The Sweep tool creates a 3D shape by moving a 2D profile along an open or closed sketch
+[00:29] path.
+[00:30] We'll first sketch the path of the paperclip, followed by the circular profile.
+[00:36] Similar to the toy block on Day 1, imagine the paperclip lying flat on a table.
+[00:41] We'll sketch from the top view.
+[00:44] Activate Create Sketch and select the bottom XY origin plane.
+[00:49] Fusion automatically reorients the view to look directly at the sketch plane.
+[00:54] Activate the Line tool with the keyboard shortcut L for Line.
+[00:59] Follow the best practice of starting at the origin point.
+[01:03] For your convenience, I've linked to a reference image below to help you follow along with all the dimensions.
+[01:10] Sketch the first line vertically at a distance of 16.25 mm.
+[01:16] To fully define this sketch, we'll use Sketch Dimensions and Constraints to lock each line
+[01:22] in place.
+[01:24] Click to place the line where it snaps vertically.
+[01:27] A vertical glyph will appear to represent the vertical sketch constraint.
+[01:32] Remember, the Line command remains active, allowing you to continue creating lines until
+[01:37] you press the Escape key to exit.
+[01:40] Create a line running to the right at a distance of 7.5 mm.
+[01:45] This line serves as the overall width excluding the final profile thickness.
+[01:50] Note the perpendicular constraint that Fusion automatically applies at the corner.
+[01:56] Sketch the next line down 26.25mm.
+[01:59] Again, click to place a line where it snaps perpendicular to the previous line.
+[02:06] As you sketch, keep an eye on the automatic sketch constraints, you can always select
+[02:11] and delete them if needed.
+[02:13] You can also undo and reactivate the line command if you accidentally snap to the wrong point.
+[02:20] Create a line running to the left 6 as the paper clip gets smaller in size Then draw a vertical line 19 long
+[02:34] Next, move back to the right 5.5mm.
+[02:40] Lastly, draw back down 9.25mm.
+[02:45] Once you finish sketching, press the Escape key to clear the line command.
+[02:51] Notice that all of your sketch lines appear black.
+[02:54] These black lines indicate that the sketch is fully defined
+[02:57] with constraints and dimensions.
+[03:00] Fully defined lines will not move or update unless you manually change
+[03:04] those constraints or dimensions.
+[03:06] In Fusion, the other way to know a sketch is fully defined is to toggle open
+[03:10] the Sketches folder in the browser.
+[03:12] A red lock icon appears when the sketch is fully defined.
+[03:17] We'll continue to discuss constraints and this concept in a dedicated lesson later in this course.
+[03:24] Remember from Day 2, you can click and drag dimensions to move them out of the way.
+[03:29] It's always a good idea to move them so they don't overlap sketch objects.
+[03:35] The Sketch palette allows you to hide dimensions, constraints, and other geometry.
+[03:40] This can be helpful when you need to focus on a certain aspect of a sketch.
+[03:46] To finish the sketch, we need to add the rounded ends.
+[03:50] The three lines that run horizontally are not necessary for our sweep path.
+[03:55] These allowed us to keep sketching without reactivating the Line command each time
+[03:59] and also helped us to find the width of the paperclip.
+[04:03] We do not want them to interfere with the sweep path, so we'll turn them into construction lines.
+[04:08] lines. Hold down the Shift key and select the three horizontal lines.
+[04:15] Right-click and select the Construction option from the Marking menu.
+[04:19] Remember, construction lines are dashed lines and will not affect the sketch profile.
+[04:25] We'll use the Tangent Arc tool to sketch the rounded ends of the paperclip shape.
+[04:31] You'll be activating tools frequently in Fusion. One tip is to press the keyboard shortcut letter
+[04:36] This opens the Shortcuts box where you can type out the desired feature.
+[04:40] Type out Tangent.
+[04:43] Notice we have a few options Select the tangent arc to activate it Once active click the two endpoints where our construction lines run Make sure to click where it snaps to the endpoints
+[04:58] Notice the tangent arc tool automatically applies a tangent constraint to the curve and the adjacent line.
+[05:05] This tangent constraint ensures smooth geometry throughout the transition,
+[05:09] which is ideal in preparation for the sweep command.
+[05:12] Repeat this process for the remaining two ends.
+[05:17] Double-check that you see the tangent icon for each one.
+[05:25] If not, delete the arc and sketch it again.
+[05:29] Our path is now complete.
+[05:32] A best practice in Fusion is to rename your objects in the browser.
+[05:36] This includes sketches, bodies, and so on.
+[05:40] Press Escape to clear any commands and click the name once to select it and a second time
+[05:45] to edit it.
+[05:47] Name this Sweep Path.
+[05:50] Naming your sketches makes parametric modeling easier, especially when you work on larger
+[05:55] projects.
+[05:58] Select Finish Sketch and view the model from the Home position.
+[06:02] To create a sweep that follows this paperclip shape, you need a sketch profile.
+[06:07] In this case, we'll use a standard circle as a paperclip is a round piece of steel bent
+[06:13] into a loop shape.
+[06:15] Since you followed the best practice of starting at the origin point, you can sketch on the
+[06:19] front XZ plane to create the profile.
+[06:23] Toggle open the origin folder in the browser.
+[06:27] Select the XZ origin plane to see a preview and verify it is the correct plane.
+[06:33] From here, right-click on the XZ plane in the browser and select Create Sketch.
+[06:39] This offers yet another way to create a new sketch in Fusion.
+[06:43] As you learn Autodesk Fusion, you'll find many different ways to activate features.
+[06:49] Activate the Center Diameter Circle with the keyboard shortcut C for Circle.
+[06:55] Select the origin point for the center of the circle.
+[06:58] This represents the paperclip's thickness, which generally ranges from 0.5 to 1 mm.
+[07:05] I'll define mine as 0.75 mm, but you can choose your desired thickness.
+[07:12] Remember to click to place the circle Looking at the model from the Home position you now have everything necessary to complete a sweep a path and a sketch profile to sweep along it
+[07:26] Activate Sweep from the Create menu of the Solid tab. Note that Autodesk Fusion also includes the
+[07:32] Sweep command in the Surface and T-Spline modeling environments. Ensure you activate the blue Solid
+[07:39] modeling sweep. You will notice that Fusion supports other types of sweeps.
+[07:45] Use the default single path option since we only have one path.
+[07:50] For future reference, keep in mind that sweeps can be more complex by using additional guide rails.
+[07:56] Similar to the Extrude and Revolve commands, start by defining the sketch profile.
+[08:02] Select the profile circle by clicking inside it.
+[08:04] Choose the Path Selector in the Sweep dialog to select the sketch path.
+[08:11] Before you click, notice the Chain Selection option is checked by default.
+[08:16] Chain Selection automatically selects all sketch objects that touch or chain together.
+[08:21] In this case, it allows you to select the entire path with a single click.
+[08:27] If I clear the selector in the dialog and uncheck Chain Selection, you can select individual
+[08:33] sketch entities. Neither method is right or wrong, your choice often depends on the specific
+[08:40] project and your desired outcome. Lastly, you can change the distance the sweep
+[08:46] follows. Either drag the directional arrow on the model or define a distance value in
+[08:52] the dialog box. This distance often confuses beginners because it does not use units of
+[08:58] measure. Instead, Fusion uses values between 0 and 1, where 1 represents 100% of the path.
+[09:07] For example, type 0.5 to sweep across half or 50% of the path.
+[09:15] As you can see, the Sweep tool allows you to quickly create various shapes. Spend some
+[09:19] time practicing sketching other basic paths and try sweeping different profile shapes.
+[09:25] job completing your paperclip. Don't forget to save and I'll see you on day four where we'll
+[09:31] dive into one of the more air-prone but rewarding tools in Fusion as you create a complex glass
+[09:37] bottle.

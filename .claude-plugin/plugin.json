@@ -1,0 +1,12 @@
+{
+  "name": "3d-printing-coach",
+  "version": "0.1.0",
+  "description": "Three Claude Code skills for the 3D-printing pipeline: a Fusion 360 design-conversation partner, a Fusion 360 tutorial-video router with timestamped jump-to-the-moment links, and a router that recommends the right web/desktop tool for tasks like splitting STLs, adding texture, repairing meshes, calibrating printers, and AI/photo-to-3D generation.",
+  "author": {
+    "name": "Mike Ford",
+    "url": "https://github.com/michael-ford"
+  },
+  "license": "MIT",
+  "keywords": ["3d-printing", "fusion360", "cad", "tutorial", "skills", "design", "stl", "slicer"],
+  "homepage": "https://github.com/michael-ford/3d-printing-coach"
+}

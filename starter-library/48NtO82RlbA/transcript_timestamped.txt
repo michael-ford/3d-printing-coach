@@ -1,0 +1,522 @@
+[00:00] Hello, my name is Stephen from 3D Printer Academy, and this is a complete beginner's guide to Autodesk Fusion 360.
+[00:06] Fusion is an easy-to-use, beginner-friendly, yet powerful CAD software application that's free for personal use.
+[00:12] You can find the download page by searching for Fusion 360 for personal use.
+[00:16] You'll need to create an account and verify your email.
+[00:18] After going through the install process, you'll be prompted to sign in again, and it'll ask you a few more things.
+[00:24] In 2025, Fusion 360 is really pushing their Hubs feature.
+[00:29] It basically allows you to collaborate with the team, but for individual users, it doesn't really matter.
+[00:34] When you open Fusion for the first time, it'll look something like this.
+[00:38] Go ahead and click New.
+[00:39] I personally think they've overcomplicated opening Fusion for the first time for new users.
+[00:45] There's really too many pop-ups, and I know they're trying to help, but it's a little bit confusing.
+[00:49] Go ahead and browse through the helpful panels if you want,
+[00:52] but I'm just going to go ahead and close them and show you exactly what you need to know right away.
+[00:57] So here we are in an empty new design.
+[01:00] Now, before we go and create our first design,
+[01:02] it's important to know the save system for Fusion.
+[01:05] Up here on the top left right here,
+[01:07] you'll see the data panel.
+[01:09] And here's where you'll see all of your projects.
+[01:11] For example, if I click new project here,
+[01:14] we can name the project, project one.
+[01:17] And in the project, you could have multiple designs.
+[01:21] So when I go ahead and save our empty design here,
+[01:24] Simply go up to a file and you go to save and we can save this design in a location
+[01:31] So if you click this drop down here, you can see we have our new project that we just created project one
+[01:37] So how it works is you basically have a project and inside of a project you could have multiple designs
+[01:43] So I can call this design one I could save it now if I go ahead and click Save as
+[01:48] You'll see if I drop down here in our project one
+[01:52] there is design one, and now maybe I could call this
+[01:55] design one A or something like that.
+[01:58] So now we have two designs in that project.
+[02:01] So the default project is the admin project,
+[02:04] and here's the new project we created here.
+[02:06] So I double click there, you can see our two new designs.
+[02:10] So an important thing to note with the free
+[02:12] personal use version of Fusion 360,
+[02:15] is that you could only have 10 live
+[02:18] or editable documents at a time.
+[02:21] You could have more than 10 documents,
+[02:23] even though it makes it seem like you can't really,
+[02:25] but you actually can.
+[02:26] So if I go ahead and, so you'll notice here on the left here,
+[02:29] I have 10 designs that I've created.
+[02:31] If I go ahead and try to create a new design,
+[02:33] you'll see it says read only.
+[02:35] Document limit has been reached.
+[02:37] So what you have to do is go to one of your old documents
+[02:40] and change it from editable to read only.
+[02:43] And you could always change it back to editable again
+[02:45] in the future.
+[02:46] But now I can save this new design that I have here.
+[02:50] Go ahead and save.
+[02:51] And now I can call this one design 11.
+[02:54] So you notice now we have more than 10 designs.
+[02:57] Right here, there it is.
+[02:58] But we could only have 10 editable designs at a time.
+[03:03] So if you ever want to create another project
+[03:05] after you've done your first 10,
+[03:07] just go ahead and make one of the old ones,
+[03:08] go to editable and then just click on read only.
+[03:12] Make read only.
+[03:13] So that's all you have to do
+[03:14] to basically have unlimited designs with the free version.
+[03:18] So that's basically how the save system works in Fusion 360.
+[03:22] Now I'm going to go ahead and make design 11 here read only,
+[03:26] go back to design one and make that editable.
+[03:29] So now let's go back and make sure we're in design one here.
+[03:31] Now we're in design one and it's editable.
+[03:33] So to close the data panel, you go back to home
+[03:36] and then click on the X button up here.
+[03:39] All right, I think the best way to learn Fusion 360
+[03:41] is to go through a quick and easy example project.
+[03:45] So in this project, we'll be creating
+[03:47] a 3D printable phone stand.
+[03:50] Now, what we're looking at here is the viewport.
+[03:52] This is where we're going to create the object.
+[03:55] And on the top right here, we have the view cube.
+[03:57] You could use that to rotate the view around like so.
+[04:00] You just click on it like this.
+[04:02] Or we could pan by using the middle mouse button like so,
+[04:06] or hold Shift and the middle mouse button
+[04:09] to rotate the view.
+[04:10] And you could use the scroll wheel
+[04:13] or your trackpad to zoom.
+[04:16] Now in Fusion 360, there are two ways
+[04:18] that we could create a three-dimensional object.
+[04:22] We can go up to Create here,
+[04:24] and we can start with a primitive,
+[04:26] a pre-made simple basic shape like a box,
+[04:30] a cylinder, a sphere, or a pipe.
+[04:33] Or the other way to make a little bit more custom objects
+[04:37] is to start with a 2D sketch.
+[04:39] So if I go here and click on Create Sketch,
+[04:43] we'll need to select a plane to create the sketch on.
+[04:46] So you could click on one of the wall planes
+[04:48] or the floor plane.
+[04:50] So let's go ahead and click on the floor plane here.
+[04:52] And now we could draw a 2D area or a shape
+[04:56] and use that to create the 3D object.
+[04:58] I'll show you how it works.
+[05:00] So let's say I click on the line tool
+[05:02] and I start from the origin here.
+[05:04] I could go up and I could type in,
+[05:07] let's say 20 millimeters, press enter,
+[05:09] create another line right here.
+[05:11] you could click line or you could press L on the keyboard.
+[05:14] And let's say this time we want it to be 40.
+[05:16] Click, and then I can go down here and it'll snap there.
+[05:19] And I can finish the shape like this.
+[05:21] Now we have a custom shape
+[05:22] and I can even create a circle inside of the shape like so.
+[05:26] And you can move the shape around
+[05:28] by clicking the center button like this.
+[05:30] I'll snap it here.
+[05:31] And if we click finish sketch,
+[05:32] we can now take this custom sketch here,
+[05:35] click on the area like so and go ahead and extrude it So that the really easy way to create three objects in Fusion 360 using a sketch The other way we can create this same object here
+[05:48] is by using the primitives.
+[05:50] So we go to box.
+[05:52] And once again, we have to select the plane
+[05:55] we want to create the box on.
+[05:57] And I'll go ahead and hide this body here
+[05:59] since it's kind of in the way.
+[06:01] I'll click on the floor plane once again.
+[06:03] Let's turn on that body again.
+[06:04] Now let's go ahead and create the base shape like so.
+[06:08] So I'll just click and drag out the first two dimensions and we'll pull up here for
+[06:13] the third dimension and go ahead and click OK.
+[06:16] But now we need to create a hole.
+[06:17] So we go to create and go past hole.
+[06:20] Don't do a hole.
+[06:20] Let's do a cylinder and we can select the top surface of this object and then we could
+[06:25] drag it down.
+[06:26] And when it's red here, it means it'll take away from that object.
+[06:29] It'll subtract from it.
+[06:30] So it'll create a cut on that object and we go ahead and click OK.
+[06:34] So that's the two different ways that you could create objects in Fusion 360, either
+[06:38] starting from a sketch or using the primitives and they both could end up
+[06:42] with the same result and you could also do a combination of sketches and
+[06:46] primitives as well for example let me go ahead and hide these two objects here
+[06:51] and create a new box on the floor plan again and just do it kind of quick we'll
+[06:56] go slow for the phone stand so you could follow along if I click on it this face
+[07:00] here and click on sketch now we're creating a sketch on that face and I
+[07:05] I could make a 2D sketch like so.
+[07:08] I'll just make it kind of like this, just something random.
+[07:11] And you could take this now custom sketch on that face
+[07:16] and extrude it.
+[07:17] You could either go out and make kind of a,
+[07:19] like this triangle peg, or I could go in
+[07:22] and it'll cut that jagged triangle hole in the object.
+[07:27] Now, the really cool thing about Fusion 360
+[07:29] is you could go back in time to any command
+[07:32] that you've done and change it.
+[07:34] For example, let's say we're not happy with the shape
+[07:37] of our custom sketch cutout right here.
+[07:40] Well, if you go down to the timeline
+[07:42] and you can double click on it
+[07:44] and now we could edit this sketch.
+[07:46] So I go ahead and change the shape of this sketch.
+[07:48] Maybe we want it to be like this or something,
+[07:50] or let's just make it a little bit wider.
+[07:52] How about that?
+[07:53] Now, if we click finish sketch, it'll update that hole.
+[07:56] You could also go back to any step along the way.
+[08:00] So you could also scroll back like this
+[08:02] just by clicking on this back arrow
+[08:04] and it'll take us back in time.
+[08:05] You notice we can't see anything
+[08:06] because our object visibility was turned off.
+[08:08] But if I go ahead and let's go all the way to the end here
+[08:12] and turn everything on,
+[08:13] you'll notice we can see every step,
+[08:15] every kind of command that we've taken along the timeline.
+[08:19] And you just jump all the way back
+[08:20] to the current position that we have here.
+[08:22] I'll go ahead and hide those objects there.
+[08:24] Now I've been using this tree right here.
+[08:27] This is our object tree.
+[08:28] And basically we have this folder,
+[08:30] which contains our bodies.
+[08:32] and we have, so we have three bodies right now.
+[08:34] You could toggle the visibility here,
+[08:36] and we have this folder which contains our sketches.
+[08:39] So just like on the timeline,
+[08:41] we can go into the sketch and edit it as well.
+[08:44] So if we want to change this hole another way,
+[08:48] you could double click on this sketch here,
+[08:50] and you could change it as well.
+[08:51] It really makes the design process a lot easier
+[08:53] because if you ever need to modify or adjust something,
+[08:56] you can simply go back to the timeline
+[08:59] or back to your sketches and change a feature.
+[09:03] All right, now with that,
+[09:03] let's go ahead and do a complete project
+[09:05] from start to finish using Fusion 360.
+[09:08] Now we're gonna be creating a phone stand.
+[09:11] So the first step will be creating a mock-up of our phone.
+[09:14] That way we can design the stand around it.
+[09:17] So to do that, let's just go ahead
+[09:18] and create a simple box primitive right here.
+[09:22] So we'll go to create and box,
+[09:24] and let's go ahead and create it.
+[09:25] This time, let's do a vertical plane
+[09:27] since the phone would be standing up vertically.
+[09:29] And let's go ahead and click the origin point
+[09:32] right here at the center,
+[09:33] and we'll drag out and set the first two dimensions.
+[09:36] Now I have an iPhone 15 Pro.
+[09:39] So in this case, it'll be, let's see how tall it is,
+[09:42] 146.6 tall.
+[09:45] And to go to the other dimension, you just press Tab.
+[09:48] That's how you switch between the two dimensions here.
+[09:50] And for the width, it's 70.6 millimeters.
+[09:55] Now go ahead and press Enter.
+[09:57] And now we need to set the thickness.
+[09:58] So the thickness of the iPhone 15 Pro is 8.25 millimeters.
+[10:04] And go ahead and click enter or return.
+[10:06] For measuring objects, I highly recommend
+[10:07] getting some digital calipers like these.
+[10:10] I like these ones so much,
+[10:11] I've purchased them three times already, they're on sale.
+[10:14] I'll have a link in the description below.
+[10:16] Okay, so that's looking pretty good.
+[10:17] Let me just zoom out a little bit
+[10:19] and pan and rotate a little bit as well.
+[10:22] So let's go ahead and round the corners.
+[10:24] It'll introduce you to a new tool,
+[10:26] which is called a fillet.
+[10:28] So we could select the edges of our shape like so,
+[10:31] and if you hold shift,
+[10:33] we could select multiple edges at once
+[10:35] and then rotate around while still holding shift,
+[10:37] and we could select all four of these edge corners.
+[10:41] Now, if you go up here and click fillet,
+[10:43] we could round the corners.
+[10:45] So I'm going to type in 10
+[10:47] and just have a more realistic phone looking mock up here
+[10:51] and go ahead and click okay.
+[10:52] Now, another tool similar to a fillet is the chamfer tool.
+[10:56] So if we select on this edge here and this edge here,
+[10:59] and if we add a chamfer, this is pretty cool.
+[11:02] What it does is it automatically will chamfer
+[11:04] the entire loop right here.
+[11:07] So I'll go to modify.
+[11:09] And if you go to chamfer,
+[11:10] you'll see it's right next to the fillet tool
+[11:12] because they're very similar.
+[11:13] Go to chamfer.
+[11:14] And now you'll see it automatically selects the entire,
+[11:17] it's called the tangent chain here.
+[11:19] You could turn it off or on if you want as well,
+[11:21] but it automatically selects the entire tangent chain basically the whole loop of edges and we could set the chamfer amount In this case let just do one So there we have our one millimeter chamfer
+[11:32] and it's looking a lot more like a regular phone.
+[11:35] Let's go ahead and click OK.
+[11:37] And now that we have a mock-up of our phone,
+[11:39] let's go ahead and create a phone stand.
+[11:42] By the way, this video is sponsored
+[11:43] by Fusion 360 Masterclass.
+[11:46] If you wanna go deeper into Fusion 360,
+[11:48] every year we come out with a new masterclass.
+[11:50] So 2025 is coming out soon.
+[11:52] If you want a big discount,
+[11:54] go ahead and click notify me on launch.
+[11:56] You can find more details in the description below.
+[11:58] We also have more in-depth free tutorials
+[12:00] on the 3D Printer Academy tutorials channel.
+[12:03] So in Fusion 360,
+[12:04] you can measure the distance between points.
+[12:07] You can measure the lengths of edges
+[12:09] and the distance between faces.
+[12:11] So to do that, all you need to do is select one or more things
+[12:14] and it'll tell you some details about that.
+[12:16] So for example, if you want to see how long this edge is right here,
+[12:20] just select on that edge and you can see it says one edge on the bottom right here one edge of a
+[12:25] length of 6.25 now that's not the total thickness of the phone because of the chamfer if you want
+[12:32] to know the total thickness we can select on in this face here rotate around and hold shift and
+[12:37] select the face on the back and we can see the distance is 8.25 so let's go ahead and create
+[12:43] the actual phone stand so let's go to create up here in the top left and i think for this instead
+[12:48] Instead of starting with a sketch, let's go ahead and start with a box.
+[12:53] So I'll select box here and I'll rotate around like so and let's select on this face right here.
+[12:59] Now I'll start from the origin point and let's kind of eyeball the dimensions here.
+[13:03] We want it to be wide enough in this direction so it's stable but not too wide.
+[13:08] Let's do 42. So I'll press tab to switch between the two dimensions and I'll type in 42.
+[13:15] It's pretty short so it's not gonna be the most stable
+[13:17] but I want it to be kind of small
+[13:19] and kind of out of the way.
+[13:20] And for the height,
+[13:21] let's do also another pretty small dimension here.
+[13:24] Let's try 20.
+[13:25] So we'll have a pretty low profile phone stand.
+[13:29] I'll press enter.
+[13:29] Now you notice here,
+[13:30] it's automatically detecting what it thinks it should do
+[13:33] and right now it's cutting away from our model.
+[13:36] If we go to the settings of our box over here,
+[13:38] we could change the operation to create a new body.
+[13:42] So you notice there's different options.
+[13:43] We could either join it,
+[13:44] We could cut it, intersect, new body, or a new component.
+[13:48] Let's go ahead and do a new body.
+[13:50] Now we could drag it out here,
+[13:51] and a cool trick you could do
+[13:53] is instead of manually setting the dimension here,
+[13:57] we could select on this face
+[13:59] and it'll automatically snap to that face there.
+[14:02] So once again, if I drag this arrow here,
+[14:04] I could click on this face, this point, this edge,
+[14:07] and it'll automatically snap to that length.
+[14:10] So it's the same width as a phone,
+[14:12] which is 70.6 millimeters.
+[14:15] Now let's go ahead and click OK.
+[14:16] So we have the mock-up of the phone
+[14:18] and we have the kind of the start of the stand here,
+[14:21] but the phone is kind of in the way.
+[14:23] So let's go ahead and turn that off.
+[14:25] And now with the phone turned off,
+[14:27] I noticed it's not quite tall enough of a box to start with,
+[14:31] in my opinion.
+[14:32] So what we could do is if you select on this face here
+[14:35] and right click, you'll notice we have all these tools
+[14:39] that we could select from.
+[14:40] So one thing we could do is go to move and copy.
+[14:43] And this is a great feature of Fusion 360
+[14:46] that makes designing things really easy
+[14:47] because you always just manually move faces like so.
+[14:50] So watch this.
+[14:51] You go to move copy
+[14:52] and now we could just drag it up like so
+[14:55] and change the position of whatever we have selected.
+[14:58] And we can even rotate it as well like so.
+[15:00] So it's a little bit confusing to see from here,
+[15:02] but you can see I'm rotating it like this.
+[15:04] So I want that to be zero
+[15:05] and I think this is a little bit tall.
+[15:07] I think right here should be fine.
+[15:09] I believe that's taller than it was before.
+[15:11] Yeah, it's 30 instead of 20.
+[15:13] So now let's go ahead and actually create the cutout
+[15:15] for the phone stand.
+[15:17] So a good way to do that would be to create a sketch
+[15:20] along this face here,
+[15:21] and then we'll extrude it and cut it along lengthwise.
+[15:25] So let's go ahead and create a sketch.
+[15:27] After selecting this face here, we'll create a sketch.
+[15:30] And let's go ahead and create a custom sketch here.
+[15:33] And I'll introduce you to a new thing as well,
+[15:36] which is called constraints.
+[15:37] So if we go up and create a line here,
+[15:39] if you drag your cursor over this line here,
+[15:42] you'll notice a triangle appears right at the midpoint.
+[15:45] And that means it's automatically going to create
+[15:48] a midpoint constraint.
+[15:50] So if we click here where the triangle is,
+[15:52] and drag down, and let's go ahead
+[15:54] and type a dimension as well.
+[15:55] Let's do 18.
+[15:56] And click, you'll notice the line,
+[15:58] first off is a black line,
+[16:00] second off we have a triangle here,
+[16:02] and we have this kind of T shape here
+[16:04] as well as a dimension here.
+[16:06] If I create another line again,
+[16:08] and this time just click anywhere in here,
+[16:10] and this time I don't type a dimension or anything,
+[16:12] you'll notice the line is blue.
+[16:14] So basically this line here is properly constrained,
+[16:18] and this line is completely unconstrained.
+[16:20] If I try to move this one, I can.
+[16:23] If I try to move this one, I can't
+[16:25] because it's completely constrained.
+[16:27] So in Fusion 360, the proper way to design something
+[16:31] is to design things fully constrained.
+[16:33] That way, if we wanna go back in our timeline
+[16:36] and change the dimension of something,
+[16:37] you could always just go back to that dimension
+[16:39] and change it.
+[16:40] Now this triangle here, that's our midpoint constraint.
+[16:43] You'll notice here, I selected it
+[16:44] and you can see it's actually telling us what it is.
+[16:46] It's the midpoint constraint.
+[16:48] Basically means that this line here
+[16:50] has to be on this midpoint.
+[16:52] Now this T here means it has to be perpendicular
+[16:55] or a 90 degree angle.
+[16:56] Now in this case, we don't want it to be perpendicular.
+[16:59] So let's go ahead and select on this constraint here
+[17:02] and delete it.
+[17:02] And you notice our line has become blue And I going to delete this line here by selecting and deleting it because we don need that one Now let go ahead and set the angle that we want our phone to be at So we could create a new constraint by selecting this top line here
+[17:16] And it's the line that's being projected from the shape underneath.
+[17:20] And let's select this line here.
+[17:22] And if we press D and move our mouse, you'll see we could create a new dimension sketch.
+[17:29] Or in this case, it's the angle constraint.
+[17:31] And now we could manually select whatever angle we want.
+[17:34] So in this case, it's 90.
+[17:36] Let's do 90 and we can just do plus 10,
+[17:40] which will give us a 10 degree angle.
+[17:42] So now we have it fully constrained at a 10 degree angle.
+[17:45] Now this might seem overkill,
+[17:47] but trust me, you want your sketches to be fully constrained.
+[17:50] So now let's go ahead and create another line.
+[17:52] And this time I'll show you how we can start with a line
+[17:54] just kind of floating in space
+[17:55] and then fully constrain it afterward.
+[17:58] So let's just create a line like so.
+[18:00] And actually in this case,
+[18:01] I know how long I want the line to be.
+[18:03] I want it to be 10 millimeters and then click.
+[18:06] We want the center point of this line
+[18:07] to connect to this dot here.
+[18:09] So what we could do is select this line
+[18:12] and select midpoint constraint and then select this point.
+[18:15] And now we have, let me zoom in here.
+[18:18] We can even rotate.
+[18:19] Actually, no, I wanna look.
+[18:20] I'll click on the view cube to go straight,
+[18:22] to look straight on again.
+[18:23] Now we have this line perfectly centered on this point.
+[18:26] Now let's add one more constraint for this small line here
+[18:29] and let's make it perpendicular to this line.
+[18:31] So I'll select this line first, hold shift, select the next line.
+[18:35] And if we go up here to our constraints, we can create a perpendicular constraint.
+[18:40] All right, there we go.
+[18:41] Now let's go ahead and draw a line by pressing L from this point to the top of our box.
+[18:46] And I'm just going to go anywhere for now.
+[18:48] It'll be blue for now.
+[18:49] And create another line from here all the way up to there.
+[18:53] But we want these lines to all be parallel.
+[18:56] So we can just select all three lines here and then click on the parallel constraint.
+[19:00] So now all of these lines are parallel.
+[19:03] Now the center line, we don't really need.
+[19:05] That's a guideline.
+[19:07] So what we could do is we could change that
+[19:08] to a construction line here.
+[19:10] So I just went over here to the sketch palette tools
+[19:12] and selected construction.
+[19:15] So now you can see it's dashed.
+[19:16] And if I hover my mouse over this area,
+[19:18] it selects the whole area.
+[19:20] Compared to before,
+[19:20] if we change the line back to a regular line,
+[19:22] we have two separate areas.
+[19:24] We can select on this line, select on construction.
+[19:27] And now we have this one area here
+[19:29] controlled by the construction line, which is 19 millimeters.
+[19:33] So I know that was a lot of detail on sketches,
+[19:35] but sketches are really important in Fusion 360.
+[19:38] Now, one more thing I think we could do to make this better
+[19:41] is instead of using a midpoint constraint here,
+[19:44] let's set a distance of this point
+[19:46] to let's say this point over here.
+[19:49] So we could create a line starting from this point
+[19:51] and let's just create it, let's do 14.
+[19:54] And now we could force this point,
+[19:57] which is controlling basically this entire sketch here.
+[20:00] Let's select this point here and this point here
+[20:02] and force them to be connected.
+[20:04] Now, this is called a coincident constraint.
+[20:07] So if you go up to coincident right here,
+[20:10] it'll force that point from our original sketch
+[20:12] onto that point.
+[20:14] And now instead of it using the midpoint of this top line,
+[20:16] we could set the offset of our shape here.
+[20:20] Now, look how cool this is.
+[20:21] We could change anything we want about this sketch
+[20:23] to customize our phone stand.
+[20:25] If we wanna change the angle here,
+[20:27] Make it steeper? No problem.
+[20:28] If we want to change the offset here? No problem.
+[20:31] We can just double click and change it.
+[20:32] If we want to change the depth? No problem.
+[20:34] Super cool.
+[20:35] So there we have our complete properly constrained sketch.
+[20:38] I hope that wasn't too confusing, but sketches are really important.
+[20:42] Let's go ahead and click finish sketch.
+[20:44] Take this area here, go to extrude,
+[20:46] and it'll cut through the entire shape.
+[20:49] And I'll just drag past it. It doesn't really matter.
+[20:51] And click OK.
+[20:52] So now we have our custom phone stand.
+[20:55] And if you want to make it a little bit less angular,
+[20:58] we can just take these edges here and add fillets to them.
+[21:01] So I'll select all four of these corners and go to fillet.
+[21:04] And let's do a five millimeter fillet like so.
+[21:08] And I'll also add a chamfer to this top edge as well,
+[21:10] just so it's not quite as sharp of an object.
+[21:13] So I'll do a chamfer.
+[21:14] In this case, let's do one millimeter.
+[21:17] Now let's say we want to 3D print this object here.
+[21:20] Well, the first thing we have to do,
+[21:22] which we probably should have done
+[21:23] at the beginning of the project,
+[21:24] is actually save the project.
+[21:26] So let's go ahead and go to File, Save,
+[21:29] and it's saving it in Project 1, that's okay.
+[21:31] Let's go ahead and call it Phone Stand 1 and click Save.
+[21:34] Now for 3D printing,
+[21:36] we need to export the file as an STL file.
+[21:39] So it's really easy to export a single body in Fusion 360.
+[21:43] All you have to do is go over here to what says Body 3,
+[21:46] actually let's rename that also to Phone Stand,
+[21:50] and right-click it and click Save as Mesh.
+[21:53] Now by default, it's a 3MF.
+[21:55] Let's go ahead and switch it to an STL file
+[21:57] and we can even set the refinement settings.
+[21:59] Let's go ahead and set to high.
+[22:01] That way these rounded corners look nice
+[22:04] and let's go ahead and click OK.
+[22:06] It'll ask where to save it.
+[22:07] I'm just going to save it to my downloads and click Save.
+[22:11] Now simply drag the STL file into your slicer of choice.
+[22:15] In this case, I'm using Bamboo Studio
+[22:16] and go ahead and click Slice and then click Print.
+[22:21] So here it is fully 3D printed
+[22:22] and now he gets some cool shots for future videos.
+[22:25] I hope you found this video helpful.
+[22:27] Once again, my name is Steven,
+[22:28] the creator of 3D Printer Academy.
+[22:30] Go ahead and check out our site, 3dprinteracademy.com.
+[22:33] We have a bunch of free resources,
+[22:35] STL designs, courses, and more.
+[22:38] Thanks for watching and happy printing.
+[22:52] you

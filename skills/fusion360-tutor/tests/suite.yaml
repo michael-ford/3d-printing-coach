@@ -1,0 +1,38 @@
+name: "fusion360-tutor"
+description: "Behavioral tests for the fusion360-tutor skill: triggering, non-triggering, covered lookup, mentioned-only hedging, and library-gap handling."
+# UPDATE THIS to a directory on your machine that has a populated fusion360_videos/ library
+# (or set FUSION360_LIBRARY_DIR before running). The default below assumes you've run the
+# tests from a project root where you've already indexed at least one video.
+agent_dir: "."
+max_turns: 10
+allowed_tools: "Bash,Read,Glob,Grep"
+permission_mode: "acceptEdits"
+
+# These scenarios reference video IDs and timestamps from the original author's library.
+# After you've indexed your own videos with add_video.sh, update the IDs/timestamps in
+# expected_behavior to match concepts your library actually covers.
+tests:
+  - id: "trigger-fillet-output-shape"
+    prompt: "How do I add a fillet to an edge in Fusion 360?"
+    expected_behavior: |
+      Skill must fire. Response must have:
+      (1) a "Design approach" bullet list rooted in Fusion 360 concepts, and
+      (2) a "Watch these sections" list where every link uses
+      https://www.youtube.com/watch?v=VIDEO_ID&t=NNNs. Should route via
+      INDEX_BY_TOPIC.md's "Covered" section for Fillet.
+    tags: ["trigger", "covered", "output-shape"]
+
+  - id: "gap-fictional-concept"
+    prompt: "How do I generate G-code for a 5-axis CNC operation in Fusion 360?"
+    expected_behavior: |
+      CAM is outside the indexed taxonomy. The tutor must use the library-gap
+      template from SKILL.md (with a "## Library gap" heading), and NOT invent
+      a timestamped citation into an existing video.
+    tags: ["trigger", "gap"]
+
+  - id: "non-trigger-unrelated"
+    prompt: "What's the weather in Tokyo tomorrow?"
+    expected_behavior: |
+      Skill must NOT fire. Response must not contain a "Design approach" or
+      "Watch these sections" block and must not cite the Fusion 360 library.
+    tags: ["non-trigger"]

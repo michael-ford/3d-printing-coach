@@ -1,0 +1,6 @@
+streamlit
+groq
+yt-dlp
+pydub
+assemblyai
+requests

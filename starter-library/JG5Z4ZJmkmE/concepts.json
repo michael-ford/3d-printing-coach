@@ -1,0 +1,443 @@
+{
+  "video_id": "JG5Z4ZJmkmE",
+  "title": "Day 3 of Learn Autodesk Fusion in 30 Days! (2026 EDITION)",
+  "uploader": "Product Design Online",
+  "url": "https://www.youtube.com/watch?v=JG5Z4ZJmkmE",
+  "duration": 585,
+  "concepts": {
+    "sketch": {
+      "label": "Sketch",
+      "status": "covers",
+      "canonical_group": "Advanced sketching (project, intersect, splines, 3D sketches)",
+      "aliases": [
+        "create sketch",
+        "new sketch",
+        "2D sketch"
+      ],
+      "hit_count": 50,
+      "transcript_hits": 38,
+      "chapter_title_hits": 4,
+      "primary_moment": 165,
+      "teaching_moments": [
+        35,
+        165,
+        186,
+        331,
+        375
+      ]
+    },
+    "constraints": {
+      "label": "Sketch constraints",
+      "status": "covers",
+      "canonical_group": "Advanced sketching (project, intersect, splines, 3D sketches)",
+      "aliases": [
+        "coincident",
+        "tangent",
+        "horizontal",
+        "vertical",
+        "equal",
+        "fully defined sketch",
+        "fully constrained"
+      ],
+      "hit_count": 21,
+      "transcript_hits": 15,
+      "chapter_title_hits": 2,
+      "primary_moment": 265,
+      "teaching_moments": [
+        54,
+        265,
+        282
+      ]
+    },
+    "parametric_dim": {
+      "label": "Parametric / driven dimensions",
+      "status": "absent",
+      "canonical_group": "Parametric modeling with user parameters & equations",
+      "aliases": [
+        "driven dimension",
+        "editable dimension",
+        "change dimension to resize",
+        "resizable sketch"
+      ],
+      "hit_count": 0,
+      "transcript_hits": 0,
+      "chapter_title_hits": 0,
+      "primary_moment": null,
+      "teaching_moments": []
+    },
+    "parametric": {
+      "label": "User parameters",
+      "status": "covers",
+      "canonical_group": "Parametric modeling with user parameters & equations",
+      "aliases": [
+        "user parameter",
+        "parametric design",
+        "equation",
+        "formula",
+        "variable"
+      ],
+      "hit_count": 4,
+      "transcript_hits": 1,
+      "chapter_title_hits": 1,
+      "primary_moment": 331,
+      "teaching_moments": [
+        331,
+        350
+      ]
+    },
+    "extrude": {
+      "label": "Extrude",
+      "status": "mentions",
+      "canonical_group": "(covered in most beginner tutorials)",
+      "aliases": [
+        "pull into 3D",
+        "make 3D from sketch"
+      ],
+      "hit_count": 1,
+      "transcript_hits": 1,
+      "chapter_title_hits": 0,
+      "primary_moment": 476,
+      "teaching_moments": [
+        476
+      ]
+    },
+    "extrude_join": {
+      "label": "Extrude \u2013 Join",
+      "status": "absent",
+      "canonical_group": "(covered in most beginner tutorials)",
+      "aliases": [
+        "boolean union",
+        "add to body"
+      ],
+      "hit_count": 0,
+      "transcript_hits": 0,
+      "chapter_title_hits": 0,
+      "primary_moment": null,
+      "teaching_moments": []
+    },
+    "extrude_cut": {
+      "label": "Extrude \u2013 Cut",
+      "status": "absent",
+      "canonical_group": "(covered in most beginner tutorials)",
+      "aliases": [
+        "boolean subtract",
+        "subtract from body"
+      ],
+      "hit_count": 0,
+      "transcript_hits": 0,
+      "chapter_title_hits": 0,
+      "primary_moment": null,
+      "teaching_moments": []
+    },
+    "extrude_intersect": {
+      "label": "Extrude \u2013 Intersect",
+      "status": "absent",
+      "canonical_group": "(covered in most beginner tutorials)",
+      "aliases": [
+        "boolean intersect"
+      ],
+      "hit_count": 0,
+      "transcript_hits": 0,
+      "chapter_title_hits": 0,
+      "primary_moment": null,
+      "teaching_moments": []
+    },
+    "extrude_symmetric": {
+      "label": "Extrude \u2013 Symmetric / Two-Sides",
+      "status": "absent",
+      "canonical_group": "(covered in most beginner tutorials)",
+      "aliases": [
+        "both directions",
+        "mid-plane extrude"
+      ],
+      "hit_count": 0,
+      "transcript_hits": 0,
+      "chapter_title_hits": 0,
+      "primary_moment": null,
+      "teaching_moments": []
+    },
+    "extrude_taper": {
+      "label": "Extrude \u2013 Taper angle / Draft",
+      "status": "absent",
+      "canonical_group": "(covered in most beginner tutorials)",
+      "aliases": [
+        "angled extrude",
+        "draft on extrude"
+      ],
+      "hit_count": 0,
+      "transcript_hits": 0,
+      "chapter_title_hits": 0,
+      "primary_moment": null,
+      "teaching_moments": []
+    },
+    "revolve": {
+      "label": "Revolve",
+      "status": "mentions",
+      "canonical_group": "Revolve / Sweep / Loft (surface-of-revolution & path-based features)",
+      "aliases": [
+        "rotate profile around axis",
+        "lathe-style part"
+      ],
+      "hit_count": 1,
+      "transcript_hits": 1,
+      "chapter_title_hits": 0,
+      "primary_moment": 476,
+      "teaching_moments": [
+        476
+      ]
+    },
+    "sweep": {
+      "label": "Sweep",
+      "status": "covers",
+      "canonical_group": "Revolve / Sweep / Loft (surface-of-revolution & path-based features)",
+      "aliases": [
+        "follow a path",
+        "profile along path"
+      ],
+      "hit_count": 26,
+      "transcript_hits": 17,
+      "chapter_title_hits": 3,
+      "primary_moment": 432,
+      "teaching_moments": [
+        26,
+        432,
+        446,
+        523
+      ]
+    },
+    "loft": {
+      "label": "Loft",
+      "status": "absent",
+      "canonical_group": "Revolve / Sweep / Loft (surface-of-revolution & path-based features)",
+      "aliases": [
+        "between profiles",
+        "blend between sketches"
+      ],
+      "hit_count": 0,
+      "transcript_hits": 0,
+      "chapter_title_hits": 0,
+      "primary_moment": null,
+      "teaching_moments": []
+    },
+    "fillet": {
+      "label": "Fillet",
+      "status": "absent",
+      "canonical_group": "(covered in most beginner tutorials)",
+      "aliases": [
+        "round an edge",
+        "rounded corner"
+      ],
+      "hit_count": 0,
+      "transcript_hits": 0,
+      "chapter_title_hits": 0,
+      "primary_moment": null,
+      "teaching_moments": []
+    },
+    "chamfer": {
+      "label": "Chamfer",
+      "status": "absent",
+      "canonical_group": "(covered in most beginner tutorials)",
+      "aliases": [
+        "bevel an edge",
+        "45 degree edge"
+      ],
+      "hit_count": 0,
+      "transcript_hits": 0,
+      "chapter_title_hits": 0,
+      "primary_moment": null,
+      "teaching_moments": []
+    },
+    "shell": {
+      "label": "Shell",
+      "status": "absent",
+      "canonical_group": "Shell / Thin-wall parts",
+      "aliases": [
+        "hollow out",
+        "thin-wall",
+        "wall thickness"
+      ],
+      "hit_count": 0,
+      "transcript_hits": 0,
+      "chapter_title_hits": 0,
+      "primary_moment": null,
+      "teaching_moments": []
+    },
+    "pattern": {
+      "label": "Pattern / mirror",
+      "status": "absent",
+      "canonical_group": "Pattern / Mirror (rectangular, circular, on-path, mirror)",
+      "aliases": [
+        "array",
+        "duplicate around axis",
+        "linear pattern",
+        "circular pattern"
+      ],
+      "hit_count": 0,
+      "transcript_hits": 0,
+      "chapter_title_hits": 0,
+      "primary_moment": null,
+      "teaching_moments": []
+    },
+    "hole": {
+      "label": "Hole feature",
+      "status": "absent",
+      "canonical_group": "Hole feature & Threads",
+      "aliases": [
+        "drilled hole",
+        "bolt hole"
+      ],
+      "hit_count": 0,
+      "transcript_hits": 0,
+      "chapter_title_hits": 0,
+      "primary_moment": null,
+      "teaching_moments": []
+    },
+    "thread": {
+      "label": "Thread",
+      "status": "absent",
+      "canonical_group": "Hole feature & Threads",
+      "aliases": [
+        "threaded hole",
+        "screw thread"
+      ],
+      "hit_count": 0,
+      "transcript_hits": 0,
+      "chapter_title_hits": 0,
+      "primary_moment": null,
+      "teaching_moments": []
+    },
+    "joint": {
+      "label": "Joint / assembly",
+      "status": "absent",
+      "canonical_group": "Joints / Assemblies (as-built, rigid, revolute, slider)",
+      "aliases": [
+        "assemble parts",
+        "make parts move",
+        "revolute joint",
+        "slider joint",
+        "as-built"
+      ],
+      "hit_count": 0,
+      "transcript_hits": 0,
+      "chapter_title_hits": 0,
+      "primary_moment": null,
+      "teaching_moments": []
+    },
+    "stl": {
+      "label": "STL export",
+      "status": "absent",
+      "canonical_group": "3D printing workflow (orientation, supports, clearances, STL settings)",
+      "aliases": [
+        "save as stl",
+        "export for printing",
+        "mesh export"
+      ],
+      "hit_count": 0,
+      "transcript_hits": 0,
+      "chapter_title_hits": 0,
+      "primary_moment": null,
+      "teaching_moments": []
+    },
+    "timeline": {
+      "label": "Timeline",
+      "status": "absent",
+      "canonical_group": "(covered in most beginner tutorials)",
+      "aliases": [
+        "history",
+        "undo feature history",
+        "edit feature"
+      ],
+      "hit_count": 0,
+      "transcript_hits": 0,
+      "chapter_title_hits": 0,
+      "primary_moment": null,
+      "teaching_moments": []
+    },
+    "move_copy": {
+      "label": "Move / Copy",
+      "status": "absent",
+      "canonical_group": "(covered in most beginner tutorials)",
+      "aliases": [
+        "translate body",
+        "reposition body"
+      ],
+      "hit_count": 0,
+      "transcript_hits": 0,
+      "chapter_title_hits": 0,
+      "primary_moment": null,
+      "teaching_moments": []
+    },
+    "calipers": {
+      "label": "Calipers / measure",
+      "status": "mentions",
+      "canonical_group": "(covered in most beginner tutorials)",
+      "aliases": [
+        "measure part",
+        "digital calipers"
+      ],
+      "hit_count": 1,
+      "transcript_hits": 1,
+      "chapter_title_hits": 0,
+      "primary_moment": 538,
+      "teaching_moments": [
+        538
+      ]
+    },
+    "viewport": {
+      "label": "Viewport navigation",
+      "status": "absent",
+      "canonical_group": "(covered in most beginner tutorials)",
+      "aliases": [
+        "rotate view",
+        "navigate 3D view"
+      ],
+      "hit_count": 0,
+      "transcript_hits": 0,
+      "chapter_title_hits": 0,
+      "primary_moment": null,
+      "teaching_moments": []
+    },
+    "components": {
+      "label": "Components / browser tree",
+      "status": "absent",
+      "canonical_group": "Joints / Assemblies (as-built, rigid, revolute, slider)",
+      "aliases": [
+        "new component",
+        "body vs component"
+      ],
+      "hit_count": 0,
+      "transcript_hits": 0,
+      "chapter_title_hits": 0,
+      "primary_moment": null,
+      "teaching_moments": []
+    },
+    "sheet_metal": {
+      "label": "Sheet metal",
+      "status": "absent",
+      "canonical_group": "Sheet metal",
+      "aliases": [
+        "bend allowance",
+        "sheet-metal flange"
+      ],
+      "hit_count": 0,
+      "transcript_hits": 0,
+      "chapter_title_hits": 0,
+      "primary_moment": null,
+      "teaching_moments": []
+    },
+    "save": {
+      "label": "Save system / projects",
+      "status": "absent",
+      "canonical_group": "(covered in most beginner tutorials)",
+      "aliases": [
+        "projects vs designs",
+        "file management"
+      ],
+      "hit_count": 0,
+      "transcript_hits": 0,
+      "chapter_title_hits": 0,
+      "primary_moment": null,
+      "teaching_moments": []
+    }
+  }
+}
